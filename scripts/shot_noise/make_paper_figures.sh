@@ -31,6 +31,12 @@ python -m scripts.shot_noise.figure_regional figures "$STATS" "$IMAGES" \
     --extra-images-csv "$DATA/cloudsen12_clear_images.csv" \
     --permian-shapefile "$PERMIAN" --output-dir "$OUT" --summary-csv "$OUT/region_summary.csv"
 
+# Appendix: the gain in detections by region when the scene-structure noise is removed, from the
+# source-rate distributions of East et al. (2026) and Ehret et al. (2022).
+python -m scripts.shot_noise.figure_detection_gain figure "$STATS" "$IMAGES" \
+    "$DATA/cloudsen12_data/cloudsen12_stats_dataset_native.csv" "$DATA/cloudsen12_clear_images.csv" \
+    --permian-shapefile "$PERMIAN" --output-path "$OUT/detection_gain_by_region.png"
+
 # Figure 2: where the scenes of the two corpora are. Natural Earth coastlines, which cartopy
 # downloads on first use.
 python -m scripts.shot_noise.figure_corpora_map figure "$STATS" "$IMAGES" \
