@@ -5,7 +5,6 @@
 
 ### Bug Fixes
 
-* **docs:** cite the ES&T version of the MARS-S2L paper ([1d82b2d](https://github.com/UNEP-IMEO-MARS/marss2l/commit/1d82b2de0468d8d12b27e78ac9f6c4a0cb8d5ca7))
 * **docs:** cite the ES&T version of the MARS-S2L paper ([5282b12](https://github.com/UNEP-IMEO-MARS/marss2l/commit/5282b129b833c3a06ea90b429461332d886fe9a3))
 
 ## [0.2.13](https://github.com/UNEP-IMEO-MARS/marss2l/compare/v0.2.12...v0.2.13) (2026-10-07)
