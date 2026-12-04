@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.14](https://github.com/UNEP-IMEO-MARS/marss2l/compare/v0.2.13...v0.2.14) (2026-12-04)
+
+
+### Bug Fixes
+
+* **docs:** cite the ES&T version of the MARS-S2L paper ([5282b12](https://github.com/UNEP-IMEO-MARS/marss2l/commit/5282b129b833c3a06ea90b429461332d886fe9a3))
+
 ## [0.2.13](https://github.com/UNEP-IMEO-MARS/marss2l/compare/v0.2.12...v0.2.13) (2026-10-07)
 
 
