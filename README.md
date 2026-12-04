@@ -1,10 +1,10 @@
-[![MARS-S2L DOI:10.48550/arXiv.2511.21777](https://img.shields.io/badge/MARSS2L%20DOI-10.48550%2FarXiv.2511.21777-blue)](https://doi.org/10.48550/arXiv.2511.21777) [![PyPI](https://img.shields.io/pypi/v/marss2l)](https://pypi.org/project/marss2l/) [![PyPI - License](https://img.shields.io/pypi/l/marss2l)](https://github.com/UNEP-IMEO-MARS/marss2l/blob/main/LICENSE) [![HF](https://img.shields.io/badge/%F0%9F%A4%97-Datasets-yellow)](https://huggingface.co/datasets/UNEP-IMEO/MARS-S2L) [![HF](https://img.shields.io/badge/%F0%9F%A4%97-Models-yellow)](https://huggingface.co/UNEP-IMEO/MARS-S2L)[![docs](https://badgen.net/badge/docs/unep-imeo-mars.github.io%2Fmarss2l/blue)](https://unep-imeo-mars.github.io/marss2l/)
+[![MARS-S2L DOI:10.1021/acs.est.6c06060](https://img.shields.io/badge/MARSS2L%20DOI-10.1021%2Facs.est.6c06060-blue)](https://doi.org/10.1021/acs.est.6c06060) [![PyPI](https://img.shields.io/pypi/v/marss2l)](https://pypi.org/project/marss2l/) [![PyPI - License](https://img.shields.io/pypi/l/marss2l)](https://github.com/UNEP-IMEO-MARS/marss2l/blob/main/LICENSE) [![HF](https://img.shields.io/badge/%F0%9F%A4%97-Datasets-yellow)](https://huggingface.co/datasets/UNEP-IMEO/MARS-S2L) [![HF](https://img.shields.io/badge/%F0%9F%A4%97-Models-yellow)](https://huggingface.co/UNEP-IMEO/MARS-S2L)[![docs](https://badgen.net/badge/docs/unep-imeo-mars.github.io%2Fmarss2l/blue)](https://unep-imeo-mars.github.io/marss2l/)
 
 # <img src="./notebooks/logo.png" alt="Logo" width='7%'> MARS-S2L
 
 This package contains the operational UNEP International Methane Emissions Observatory (IMEO) pipeline for methane plume detection, segmentation, and quantification in Sentinel-2 and Landsat satellite imagery. The methods and models implemented in this package are described in:
 
-> Mateo-García, Allen, Irakulis-Loitxate et al., *Artificial intelligence for methane detection: from continuous monitoring to verified mitigation* [10.48550/arXiv.2511.21777](https://arxiv.org/abs/2511.21777)
+> Mateo-García, Allen, Irakulis-Loitxate et al., *Artificial intelligence for methane detection: from continuous monitoring to verified mitigation*. Environmental Science & Technology (2026). [10.1021/acs.est.6c06060](https://doi.org/10.1021/acs.est.6c06060)
 
 ### Licence
 
@@ -26,7 +26,7 @@ pip install marss2l
 
 ## *End-to-end* inference [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UNEP-IMEO-MARS/marss2l/blob/main/notebooks/examples/download_and_inference.ipynb)
 
-[This tutorial](./notebooks/examples/download_and_inference.ipynb) demonstrates an *end-to-end* example of the UNEP IMEO pipeline for detecting methane plumes in Sentinel‑2 and Landsat imagery. It downloads, compute the multi-band, multi-pass (MBMP, [Irakullis‑Loitxate et al., 2022](https://doi.org/10.1021/acs.est.1c04873)) retrieval, run inference with the MARS-S2L model ([Allen et al., 2025](https://arxiv.org/abs/2511.21777)), quantify the retrieval ΔXCH₄ and estimate the flux rate of detected plumes ([Gorroño et al., 2023](https://amt.copernicus.org/articles/16/89/2023/)).
+[This tutorial](./notebooks/examples/download_and_inference.ipynb) demonstrates an *end-to-end* example of the UNEP IMEO pipeline for detecting methane plumes in Sentinel‑2 and Landsat imagery. It downloads, compute the multi-band, multi-pass (MBMP, [Irakullis‑Loitxate et al., 2022](https://doi.org/10.1021/acs.est.1c04873)) retrieval, run inference with the MARS-S2L model ([Mateo-García et al., 2026](https://doi.org/10.1021/acs.est.6c06060)), quantify the retrieval ΔXCH₄ and estimate the flux rate of detected plumes ([Gorroño et al., 2023](https://amt.copernicus.org/articles/16/89/2023/)).
 
 **Important considerations:**
 
@@ -194,12 +194,13 @@ If you find this work useful, please cite:
 
 ```bibtex
 @article{mateogarcia_2026,
-    title = {Artificial intelligence for methane detection: from continuous monitoring to verified mitigation},
-    author = {Mateo-Garcia, Gonzalo and Allen, Anna and Irakulis-Loitxate, Itziar and Montesino-San Martin, Manuel and Watine, Marc and Randles, Cynthia and Mokalled, Tharwat and Raunak, Alma and Castañeda-Martinez, Carol and Jonhson, Juan Enmmanuel and Gorroño, Javier and Requeima, James and Cifarelli, Claudio and Guanter, Luis and Turner, Richard E. and Caltagirone, Manfredi},
-    url = {http://arxiv.org/abs/2511.21777},
-    doi = {10.48550/arXiv.2511.21777},
+    title = {Artificial Intelligence for Methane Detection: From Continuous Monitoring to Verified Mitigation},
+    author = {Mateo-García, Gonzalo and Allen, Anna and Irakulis-Loitxate, Itziar and Montesino-San Martin, Manuel and Watine, Marc and Randles, Cynthia and Mokalled, Tharwat and Raunak, Alma and Castañeda-Martinez, Carol and Jonhson, Juan Enmmanuel and Gorroño, Javier and Requeima, James and Cifarelli, Claudio and Guanter, Luis and Turner, Richard E. and Caltagirone, Manfredi},
+    journal = {Environmental Science \& Technology},
+    year = {2026},
     month = nov,
-    year = {2025}
+    doi = {10.1021/acs.est.6c06060},
+    url = {https://doi.org/10.1021/acs.est.6c06060}
 }
 ```
 

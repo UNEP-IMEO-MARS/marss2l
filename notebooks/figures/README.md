@@ -1,6 +1,6 @@
 # Reproduce the figures of the paper
 
-Code to reproduce the figures of the paper [Artificial intelligence for methane detection: from continuous monitoring to verified mitigation](https://arxiv.org/abs/2511.21777)
+Code to reproduce the figures of the paper [Artificial intelligence for methane detection: from continuous monitoring to verified mitigation](https://doi.org/10.1021/acs.est.6c06060)
 
 ## Install `marss2l` package
 
